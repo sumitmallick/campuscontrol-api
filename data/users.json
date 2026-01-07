@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Test Admin",
+    "email": "test@school.com",
+    "passwordHash": "$2b$10$uhXbZ8GduPooj/lDB.HPc.kXl8wfw57W/cdAiEwF.mUfNGLsQILsq",
+    "role": "admin",
+    "createdAt": "2026-01-07T11:22:27.700Z",
+    "updatedAt": "2026-01-07T11:22:27.700Z",
+    "id": "7f26bfb8-d51e-45a2-b6df-8817c7841a02"
+  },
+  {
+    "name": "Test Teacher",
+    "email": "testteacher@school.com",
+    "passwordHash": "$2b$10$jW83c6U.2T9Wz26RdAtBiuL8KjsYqZE7WwuSGVfiULAHPkVy9Rcsq",
+    "role": "teacher",
+    "createdAt": "2026-01-07T11:27:43.291Z",
+    "updatedAt": "2026-01-07T11:27:43.291Z",
+    "id": "0e5d753e-1e53-4b09-806f-54037f3bdac5"
+  },
+  {
+    "name": "Test Teacher",
+    "email": "testteacher2@school.com",
+    "passwordHash": "$2b$10$6fvXi133yPsqmZ90dw1a4.0pr3UQkJKDFKdO0kXDpmrqjs67Cz7RW",
+    "role": "teacher",
+    "createdAt": "2026-01-07T11:31:36.757Z",
+    "updatedAt": "2026-01-07T11:31:36.757Z",
+    "id": "f722fa56-d84c-4c13-8529-00c9b5216fdf"
+  },
+  {
+    "name": "Test Teacher2",
+    "email": "testteacher3@school.com",
+    "passwordHash": "$2b$10$dMYxAbXZEWdgj.jQHNcjyeM7ck.dutLQqLZlSZ66eO9.gbuEXZWfS",
+    "role": "teacher",
+    "createdAt": "2026-01-07T11:32:44.530Z",
+    "updatedAt": "2026-01-07T11:32:44.530Z",
+    "id": "20c36351-77b2-4ec7-961c-ebe9b610901c"
+  }
+]
